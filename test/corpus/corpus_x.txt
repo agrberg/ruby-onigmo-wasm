@@ -1,0 +1,9 @@
+a b c
+a # comment
+a b|c d
+(?x) a b
+(?x: a b ) c
+[a b]
+a\ b
+a [ ]b
+(?<verb>GET|POST|PUT|PATCH|DELETE) \s+ (?<path>/\S*) \s+ (?<status>\d{3}) # request line
